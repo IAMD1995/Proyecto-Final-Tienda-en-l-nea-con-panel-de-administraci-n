@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo | TecnoTienda</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%232a4cd7'/><text x='16' y='23' font-family='Arial' font-size='18' text-anchor='middle' fill='white'>T</text></svg>">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header id="encabezado" class="encabezado"></header>
+
+  <main class="contenedor">
+    <section class="hero">
+      <h1>Equipa tu espacio de trabajo</h1>
+      <p>Periféricos, audio y accesorios seleccionados. Compra en línea y recibe tu pedido en casa.</p>
+    </section>
+
+    <div class="titulo-pagina">
+      <h2>Catálogo de productos</h2>
+    </div>
+
+    <div class="filtros">
+      <div class="campo">
+        <label for="buscador">Buscar por nombre</label>
+        <input type="search" id="buscador" placeholder="Ejemplo: mouse, teclado..." autocomplete="off">
+      </div>
+      <div class="campo">
+        <label for="filtro-categoria">Categoría</label>
+        <select id="filtro-categoria">
+          <option value="">Todas las categorías</option>
+        </select>
+      </div>
+    </div>
+
+    <p id="resumen-catalogo" class="resumen"></p>
+    <div id="lista-productos" class="cuadricula"></div>
+    <p id="sin-productos" class="vacio oculto">No encontramos productos con esos criterios.</p>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <span>TecnoTienda · Proyecto final de Programación Web</span>
+      <span>Node.js · Express · MongoDB</span>
+    </div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/carrito.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/catalogo.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mis pedidos | TecnoTienda</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%232a4cd7'/><text x='16' y='23' font-family='Arial' font-size='18' text-anchor='middle' fill='white'>T</text></svg>">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header id="encabezado" class="encabezado"></header>
+
+  <main class="contenedor">
+    <div class="titulo-pagina">
+      <div>
+        <h1>Mis pedidos</h1>
+        <p>Historial de tus compras y su estado actual.</p>
+      </div>
+    </div>
+
+    <div id="lista-pedidos" class="lista-pedidos"></div>
+    <p id="sin-pedidos" class="vacio oculto">Todavía no has realizado ningún pedido.</p>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <span>TecnoTienda · Proyecto final de Programación Web</span>
+      <span>Node.js · Express · MongoDB</span>
+    </div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/carrito.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/pedidos.js"></script>
+</body>
+</html>

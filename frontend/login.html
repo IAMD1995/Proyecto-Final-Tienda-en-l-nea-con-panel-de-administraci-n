@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iniciar sesión | TecnoTienda</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%232a4cd7'/><text x='16' y='23' font-family='Arial' font-size='18' text-anchor='middle' fill='white'>T</text></svg>">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header id="encabezado" class="encabezado"></header>
+
+  <main class="contenedor">
+    <div class="pagina-auth">
+      <div class="panel">
+        <h1>Iniciar sesión</h1>
+        <p class="subtitulo">Accede con tu cuenta para comprar o administrar la tienda.</p>
+
+        <div id="error-login" class="mensaje-error oculto"></div>
+
+        <form id="form-login">
+          <div class="campo">
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" autocomplete="username" required>
+          </div>
+          <div class="campo">
+            <label for="password">Contraseña</label>
+            <input type="password" id="password" autocomplete="current-password" required>
+          </div>
+          <button class="btn btn-primario btn-bloque" type="submit" id="btn-ingresar">Ingresar</button>
+        </form>
+
+        <p class="pie-formulario">
+          ¿No tienes cuenta? <a href="registro.html">Regístrate aquí</a>
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <span>TecnoTienda · Proyecto final de Programación Web</span>
+      <span>Node.js · Express · MongoDB</span>
+    </div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/carrito.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

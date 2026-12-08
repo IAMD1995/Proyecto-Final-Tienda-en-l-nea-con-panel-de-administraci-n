@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrito | TecnoTienda</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%232a4cd7'/><text x='16' y='23' font-family='Arial' font-size='18' text-anchor='middle' fill='white'>T</text></svg>">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header id="encabezado" class="encabezado"></header>
+
+  <main class="contenedor">
+    <div class="titulo-pagina">
+      <div>
+        <h1>Tu carrito</h1>
+        <p>Revisa las cantidades antes de confirmar tu pedido.</p>
+      </div>
+    </div>
+
+    <div id="carrito-vista" class="carrito-layout">
+      <div id="lista-carrito" class="lista-carrito"></div>
+      <aside class="resumen-compra">
+        <h2>Resumen</h2>
+        <div class="resumen-linea">
+          <span>Artículos</span>
+          <span id="resumen-articulos">0</span>
+        </div>
+        <div class="resumen-linea">
+          <span>Envío</span>
+          <span>Gratis</span>
+        </div>
+        <div class="resumen-total">
+          <span>Total</span>
+          <span id="resumen-total">$0.00</span>
+        </div>
+        <button class="btn btn-primario btn-bloque" type="button" id="btn-pedido">Realizar pedido</button>
+        <button class="btn btn-secundario btn-bloque" type="button" id="btn-vaciar" style="margin-top: 0.5rem">
+          Vaciar carrito
+        </button>
+        <p style="margin: 0.9rem 0 0; font-size: 0.8rem; color: var(--texto-suave)">
+          El total y el stock se validan nuevamente en el servidor al confirmar.
+        </p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <span>TecnoTienda · Proyecto final de Programación Web</span>
+      <span>Node.js · Express · MongoDB</span>
+    </div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/carrito.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/carrito-page.js"></script>
+</body>
+</html>

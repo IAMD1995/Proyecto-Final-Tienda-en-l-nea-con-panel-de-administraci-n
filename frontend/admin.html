@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel de administración | TecnoTienda</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%232a4cd7'/><text x='16' y='23' font-family='Arial' font-size='18' text-anchor='middle' fill='white'>T</text></svg>">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header id="encabezado" class="encabezado"></header>
+
+  <main class="contenedor">
+    <div class="titulo-pagina">
+      <div>
+        <h1>Panel de administración</h1>
+        <p>Gestiona el catálogo y el estado de los pedidos.</p>
+      </div>
+    </div>
+
+    <section class="panel">
+      <div class="panel-titulo">
+        <div>
+          <h2 id="titulo-formulario">Nuevo producto</h2>
+          <p>Completa los datos y sube una foto.</p>
+        </div>
+        <button id="btn-cancelar-edicion" class="btn btn-secundario btn-pequeno oculto" type="button">Cancelar edición</button>
+      </div>
+
+      <div id="error-admin" class="mensaje-error oculto"></div>
+      <div id="exito-admin" class="mensaje-exito oculto"></div>
+
+      <form id="form-producto">
+        <input type="hidden" id="producto-id">
+        <div class="fila-campos">
+          <div class="campo">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" required>
+          </div>
+          <div class="campo">
+            <label for="precio">Precio</label>
+            <input type="number" id="precio" min="0.01" step="0.01" required>
+          </div>
+          <div class="campo">
+            <label for="categoria">Categoría</label>
+            <input type="text" id="categoria" required>
+          </div>
+          <div class="campo">
+            <label for="stock">Stock</label>
+            <input type="number" id="stock" min="0" step="1" required>
+          </div>
+        </div>
+        <div class="campo">
+          <label for="descripcion">Descripción</label>
+          <textarea id="descripcion" required></textarea>
+        </div>
+        <div class="campo">
+          <label for="imagen">Foto del producto</label>
+          <input type="file" id="imagen" accept="image/*">
+          <small id="ayuda-imagen">Obligatoria al crear un producto. Al editar, deja este campo vacío para conservar la foto actual.</small>
+        </div>
+        <button class="btn btn-primario" type="submit" id="btn-guardar">Guardar producto</button>
+      </form>
+    </section>
+
+    <section class="panel">
+      <div class="panel-titulo">
+        <div>
+          <h2>Productos</h2>
+          <p>Lista del catálogo completo.</p>
+        </div>
+      </div>
+      <div class="tabla-contenedor">
+        <table class="tabla" id="tabla-productos">
+          <thead>
+            <tr>
+              <th>Foto</th>
+              <th>Nombre</th>
+              <th>Categoría</th>
+              <th>Precio</th>
+              <th>Stock</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p id="sin-productos-admin" class="vacio oculto">No hay productos registrados.</p>
+    </section>
+
+    <section class="panel">
+      <div class="panel-titulo">
+        <div>
+          <h2>Pedidos</h2>
+          <p>Cambia el estado de cada pedido.</p>
+        </div>
+      </div>
+      <div class="tabla-contenedor">
+        <table class="tabla" id="tabla-pedidos">
+          <thead>
+            <tr>
+              <th>Pedido</th>
+              <th>Cliente</th>
+              <th>Productos</th>
+              <th>Total</th>
+              <th>Estado</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p id="sin-pedidos-admin" class="vacio oculto">No hay pedidos registrados.</p>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <span>TecnoTienda · Proyecto final de Programación Web</span>
+      <span>Node.js · Express · MongoDB</span>
+    </div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/carrito.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
