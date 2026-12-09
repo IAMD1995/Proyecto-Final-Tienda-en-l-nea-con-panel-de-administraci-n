@@ -8,12 +8,8 @@ Aplicación web completa: backend en Node.js con arquitectura MVC (Express, Mong
 
 <|end|> # | Área | Integrante (nombre y matrícula) | Responsabilidad principal |
 |---|------|----------------------------------|---------------------------|
-| 1 | Autenticación y usuarios | __________ / _________ | Modelo `Usuario`, registro, login, JWT, roles, middlewares y pantallas de acceso. |
-| 2 | Productos y catálogo | __________ / _________ | Modelo `Producto`, CRUD con foto, búsqueda y filtro; pantallas de catálogo y detalle. |
-| 3 | Carrito y pedidos | __________ / _________ | Modelo `Pedido`, creación de pedidos, stock e historial; pantallas de carrito y mis pedidos. |
-| 4 | Panel de administración y documentación | __________ / _________ | Vistas del admin, estado de pedidos, script de siembra (`seed`), README e informe. |
+| 1 | Proyecto completo | Ivan A. Minllete Diroche (20242686) | Autenticación y usuarios, productos y catálogo, carrito y pedidos, panel de administración, documentación y siembra de datos. |
 
-> Completa la tabla con los nombres y matrículas del grupo antes de entregar.
 
 ## Requisitos
 
