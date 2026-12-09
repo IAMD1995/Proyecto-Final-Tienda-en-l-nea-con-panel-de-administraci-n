@@ -1,6 +1,5 @@
 # TecnoTienda — Tienda en línea con panel de administración
 
-Proyecto final de la materia **Programación Web — Full Stack** (docente: Luis Soto).
 
 Aplicación web completa: backend en Node.js con arquitectura MVC (Express, MongoDB, JWT) y frontend en HTML, CSS y JavaScript puro.
 
